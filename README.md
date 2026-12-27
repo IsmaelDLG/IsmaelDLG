@@ -6,6 +6,7 @@
 
 I build and optimize business applications, from the database to the interface.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://ismaeldlg.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ismaeldlg/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge)](mailto:ismadlg.works@gmail.com)
 
@@ -38,6 +39,12 @@ A full stack chat application that connects to local or remote language models, 
 A REST API for playing tic-tac-toe, with user accounts, JWT authentication, saved games, database migrations and tests.
 
 `FastAPI` `SQLAlchemy` `Alembic` `SQLite` `pytest`
+
+### 🌐 [Portfolio](https://github.com/IsmaelDLG/ismaeldlg.github.io)
+
+My personal website, with my projects, experience and CV. [Visit the site](https://ismaeldlg.github.io/)
+
+`React` `Tailwind CSS` `GitHub Actions` `GitHub Pages`
 
 ## Tech stack
 
